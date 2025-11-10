@@ -1,5 +1,5 @@
 {
-  "name": "@paddle/paddle-mcp",
+  "name": "@iflow-mcp/paddle-mcp-server",
   "version": "0.1.3",
   "description": "MCP Server for Paddle Billing",
   "license": "Apache-2.0",
